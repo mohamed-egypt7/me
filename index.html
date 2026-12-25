@@ -8,7 +8,10 @@
 <meta name="theme-color" content="#0B0B0C">
 <meta property="og:title" content="محمد ياسر — بصمة">
 <meta property="og:description" content="ستاندات NFC، صفحات براند، وأبليكيشن بصمة.">
-<meta property="og:image" content="me.jpg">
+<meta property="og:image" content="https://mohamed-egypt7.github.io/me/me.jpg">
+<meta property="og:url" content="https://mohamed-egypt7.github.io/me/">
+<meta name="twitter:card" content="summary_large_image">
+<link rel="icon" href="data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'><rect width='64' height='64' rx='12' fill='%23FF4A1C'/><text x='32' y='47' font-size='42' text-anchor='middle' fill='%23F4F1EA' font-family='sans-serif'>م</text></svg>">
 <meta property="og:type" content="website">
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
@@ -190,20 +193,23 @@ body.ready .portrait .bar{transform:scale(1)}
 
 /* ---------- ticker ---------- */
 .ticker{
-  background:var(--ink);color:var(--paper);padding:16px 0;overflow:hidden;position:relative;z-index:2;
+  background:var(--ink);color:var(--paper);padding:18px 0 22px;overflow:hidden;position:relative;z-index:2;
   border-top:1px solid var(--ink);
 }
 .track{display:flex;width:max-content;animation:marq 26s linear infinite;will-change:transform}
-.track.rev{animation-direction:reverse;margin-top:6px}
-.track.thin li{font-size:clamp(17px,4.8vw,34px);font-weight:500;opacity:.85}
+.track.rev{animation:none;width:auto;justify-content:center;margin-top:18px}
+.track.rev ul+ul{display:none}
+.track.rev li{line-height:1.4}
+.track.thin li{font-size:clamp(15px,4.2vw,30px);font-weight:500;opacity:.8;line-height:2}
 .track.thin li::after{width:5px;height:5px}
 .track ul{display:flex;list-style:none;gap:0}
 .track li{
-  font-family:var(--font-dis);font-weight:600;font-size:clamp(26px,7.6vw,54px);
-  line-height:1;padding:0 .38em;display:flex;align-items:center;gap:.38em;white-space:nowrap;
+  font-family:var(--font-dis);font-weight:600;font-size:clamp(24px,6.9vw,50px);
+  line-height:1.7;padding:0 .38em;display:flex;align-items:center;gap:.38em;white-space:nowrap;
 }
 .track li::after{content:"";width:7px;height:7px;border-radius:50%;background:var(--acc);display:inline-block}
 .track li.out{color:transparent;-webkit-text-stroke:1px rgba(244,241,234,.55)}
+.track li.dim{opacity:.45}
 @keyframes marq{to{transform:translateX(-50%)}}
 
 /* ---------- statement ---------- */
@@ -396,18 +402,18 @@ footer{
   <div class="ticker" aria-hidden="true">
     <div class="track" id="track1">
       <ul>
-        <li>NFC</li><li class="out" data-ar="ستاند" data-en="stand">ستاند</li><li>QR</li><li class="out" data-ar="بصمة" data-en="mark">بصمة</li><li data-ar="تصميم" data-en="design">تصميم</li><li class="out">MOTION</li>
+        <li>NFC</li><li class="dim" data-ar="ستاند" data-en="stand">ستاند</li><li>QR</li><li class="dim" data-ar="بصمة" data-en="mark">بصمة</li><li data-ar="تصميم" data-en="design">تصميم</li><li class="out">MOTION</li>
       </ul>
       <ul>
-        <li>NFC</li><li class="out" data-ar="ستاند" data-en="stand">ستاند</li><li>QR</li><li class="out" data-ar="بصمة" data-en="mark">بصمة</li><li data-ar="تصميم" data-en="design">تصميم</li><li class="out">MOTION</li>
+        <li>NFC</li><li class="dim" data-ar="ستاند" data-en="stand">ستاند</li><li>QR</li><li class="dim" data-ar="بصمة" data-en="mark">بصمة</li><li data-ar="تصميم" data-en="design">تصميم</li><li class="out">MOTION</li>
       </ul>
     </div>
     <div class="track rev thin" id="track2">
       <ul>
-        <li data-ar="بصمة رقمية" data-en="digital mark">بصمة رقمية</li><li class="out">2026</li><li data-ar="القاهرة" data-en="Cairo">القاهرة</li><li class="out" data-ar="شغل نضيف" data-en="good work">شغل نضيف</li>
+        <li data-ar="بصمة رقمية" data-en="digital mark">بصمة رقمية</li><li class="out">2026</li><li data-ar="القاهرة" data-en="Cairo">القاهرة</li><li class="dim" data-ar="شغل نضيف" data-en="good work">شغل نضيف</li>
       </ul>
       <ul>
-        <li data-ar="بصمة رقمية" data-en="digital mark">بصمة رقمية</li><li class="out">2026</li><li data-ar="القاهرة" data-en="Cairo">القاهرة</li><li class="out" data-ar="شغل نضيف" data-en="good work">شغل نضيف</li>
+        <li data-ar="بصمة رقمية" data-en="digital mark">بصمة رقمية</li><li class="out">2026</li><li data-ar="القاهرة" data-en="Cairo">القاهرة</li><li class="dim" data-ar="شغل نضيف" data-en="good work">شغل نضيف</li>
       </ul>
     </div>
   </div>
